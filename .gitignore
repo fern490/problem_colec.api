@@ -1,0 +1,24 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos Python compilados
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Configuración de VS Code
+.vscode/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
